@@ -1,0 +1,358 @@
+{
+  "id_sessao": "20261130_134807",
+  "inicio_iso": "2026-11-30T13:48:13.320952",
+  "interface_monitorada": "Ethernet",
+  "destino_alvo": "10.201.200.204",
+  "adaptadores_ativos": {
+    "Name": "Ethernet",
+    "InterfaceDescription": "Killer E2600 Gigabit Ethernet Controller",
+    "MacAddress": "D0-8E-79-12-18-AB",
+    "LinkSpeed": "100 Mbps",
+    "Status": "Up"
+  },
+  "ipconfig_all": "Configura‡Æo de IP do Windows\n\n   Nome do host. . . . . . . . . . . . . . . . : m041285C\n   Sufixo DNS prim rio . . . . . . . . . . . . : eletronuclear.gov.br\n   Tipo de n¢. . . . . . . . . . . . . . . . . : h¡brido\n   Roteamento de IP ativado. . . . . . . . . . : nÆo\n   Proxy WINS ativado. . . . . . . . . . . . . : nÆo\n   Lista de pesquisa de sufixo DNS . . . . . . : eletronuclear.gov.br\n\nAdaptador de Rede sem Fio Wi-Fi:\n\n   Estado da m¡dia. . . . . . . . . . . . . .  : m¡dia desconectada\n   Sufixo DNS espec¡fico de conexÆo. . . . . . : \n   Descri‡Æo . . . . . . . . . . . . . . . . . : Killer(R) Wi-Fi 6 AX1650i 160MHz Wireless Network Adapter (201NGW)\n   Endere‡o F¡sico . . . . . . . . . . . . . . : 8C-1D-96-AD-50-84\n   DHCP Habilitado . . . . . . . . . . . . . . : Sim\n   Configura‡Æo Autom tica Habilitada. . . . . : Sim\n\nAdaptador de Rede sem Fio ConexÆo Local* 1:\n\n   Estado da m¡dia. . . . . . . . . . . . . .  : m¡dia desconectada\n   Sufixo DNS espec¡fico de conexÆo. . . . . . : \n   Descri‡Æo . . . . . . . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter\n   Endere‡o F¡sico . . . . . . . . . . . . . . : 8C-1D-96-AD-50-85\n   DHCP Habilitado . . . . . . . . . . . . . . : Sim\n   Configura‡Æo Autom tica Habilitada. . . . . : Sim\n\nAdaptador de Rede sem Fio ConexÆo Local* 2:\n\n   Estado da m¡dia. . . . . . . . . . . . . .  : m¡dia desconectada\n   Sufixo DNS espec¡fico de conexÆo. . . . . . : \n   Descri‡Æo . . . . . . . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2\n   Endere‡o F¡sico . . . . . . . . . . . . . . : 8E-1D-96-AD-50-84\n   DHCP Habilitado . . . . . . . . . . . . . . : NÆo\n   Configura‡Æo Autom tica Habilitada. . . . . : Sim\n\nAdaptador Ethernet Ethernet:\n\n   Sufixo DNS espec¡fico de conexÆo. . . . . . : eletronuclear.gov.br\n   Descri‡Æo . . . . . . . . . . . . . . . . . : Killer E2600 Gigabit Ethernet Controller\n   Endere‡o F¡sico . . . . . . . . . . . . . . : D0-8E-79-12-18-AB\n   DHCP Habilitado . . . . . . . . . . . . . . : Sim\n   Configura‡Æo Autom tica Habilitada. . . . . : Sim\n   Endere‡o IPv6 de link local . . . . . . . . : fe80::9d3d:808e:c2bb:73f9%14(Preferencial) \n   Endere‡o IPv4. . . . . . . .  . . . . . . . : 10.200.215.150(Preferencial) \n   M scara de Sub-rede . . . . . . . . . . . . : 255.255.255.0\n   ConcessÆo Obtida. . . . . . . . . . . . . . : segunda-feira, 30 de novembro de 2026 08:35:49\n   ConcessÆo Expira. . . . . . . . . . . . . . : ter‡a-feira, 8 de dezembro de 2026 08:35:51\n   Gateway PadrÆo. . . . . . . . . . . . . . . : 10.200.215.1\n   Servidor DHCP . . . . . . . . . . . . . . . : 10.200.200.180\n   IAID de DHCPv6. . . . . . . . . . . . . . . : 114331257\n   DUID de Cliente DHCPv6. . . . . . . . . . . : 00-01-00-01-29-6D-EB-F9-D0-8E-79-12-18-AB\n   Servidores DNS. . . . . . . . . . . . . . . : 10.200.200.201\n                                                 10.200.200.180\n                                                 10.201.200.247\n                                                 10.201.200.212\n   NetBIOS em Tcpip. . . . . . . . . . . . . . : Habilitado\n\nAdaptador Ethernet ConexÆo de Rede Bluetooth:\n\n   Estado da m¡dia. . . . . . . . . . . . . .  : m¡dia desconectada\n   Sufixo DNS espec¡fico de conexÆo. . . . . . : \n   Descri‡Æo . . . . . . . . . . . . . . . . . : Bluetooth Device (Personal Area Network)\n   Endere‡o F¡sico . . . . . . . . . . . . . . : 8C-1D-96-AD-50-88\n   DHCP Habilitado . . . . . . . . . . . . . . : Sim\n   Configura‡Æo Autom tica Habilitada. . . . . : Sim",
+  "rotas_ipv4": "===========================================================================\nLista de interfaces\n 13...8c 1d 96 ad 50 84 ......Killer(R) Wi-Fi 6 AX1650i 160MHz Wireless Network Adapter (201NGW)\n 17...8c 1d 96 ad 50 85 ......Microsoft Wi-Fi Direct Virtual Adapter\n 16...8e 1d 96 ad 50 84 ......Microsoft Wi-Fi Direct Virtual Adapter #2\n 14...d0 8e 79 12 18 ab ......Killer E2600 Gigabit Ethernet Controller\n 20...8c 1d 96 ad 50 88 ......Bluetooth Device (Personal Area Network)\n  1...........................Software Loopback Interface 1\n===========================================================================\n\nTabela de rotas IPv4\n===========================================================================\nRotas ativas:\nEndere‡o de rede          M scara   Ender. gateway       Interface   Custo\n          0.0.0.0          0.0.0.0     10.200.215.1   10.200.215.150     35\n     10.200.215.0    255.255.255.0      No v¡nculo    10.200.215.150    291\n   10.200.215.150  255.255.255.255      No v¡nculo    10.200.215.150    291\n   10.200.215.255  255.255.255.255      No v¡nculo    10.200.215.150    291\n        127.0.0.0        255.0.0.0      No v¡nculo         127.0.0.1    331\n        127.0.0.1  255.255.255.255      No v¡nculo         127.0.0.1    331\n  127.255.255.255  255.255.255.255      No v¡nculo         127.0.0.1    331\n        224.0.0.0        240.0.0.0      No v¡nculo         127.0.0.1    331\n        224.0.0.0        240.0.0.0      No v¡nculo    10.200.215.150    291\n  255.255.255.255  255.255.255.255      No v¡nculo         127.0.0.1    331\n  255.255.255.255  255.255.255.255      No v¡nculo    10.200.215.150    291\n===========================================================================\nRotas persistentes:\n  Nenhuma",
+  "tracert_inicial": "Rastreando a rota para 10.201.200.204 com no m ximo 30 saltos\n\n  1    <1 ms    <1 ms     2 ms  10.200.215.1 \n  2    <1 ms     1 ms     2 ms  10.200.17.3 \n  3    11 ms    12 ms    14 ms  192.168.200.50 \n  4     7 ms     6 ms     6 ms  10.236.17.1 \n  5     9 ms     8 ms     8 ms  10.201.200.204 \n\nRastreamento conclu¡do.",
+  "dados_pc": {
+    "coletado_em": "2026-11-30T13:48:13.320961",
+    "sistema": {
+      "NomeComputador": "M041285C",
+      "Dominio": "eletronuclear.gov.br",
+      "Fabricante": "Dell Inc.",
+      "Modelo": "XPS 8940",
+      "SistemaOperacional": "Microsoft Windows 11 Pro",
+      "VersaoSO": "10.0.26100",
+      "ArquiteturaSO": "64 bits",
+      "UltimoBoot": "2026-11-30T08:35:34.5000000-03:00",
+      "usuario": "ffabio"
+    },
+    "cpu": {
+      "processadores": [
+        {
+          "Name": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+          "NumberOfCores": 8,
+          "NumberOfLogicalProcessors": 16,
+          "MaxClockSpeed": 2901,
+          "LoadPercentage": 3
+        }
+      ],
+      "nucleos_fisicos": 8,
+      "nucleos_logicos": 16,
+      "carga_pct": 3.0
+    },
+    "memoria": {
+      "TotalVisivelBytes": 16901431296,
+      "LivreBytes": 2932805632,
+      "Pentes": [
+        {
+          "BankLabel": "",
+          "DeviceLocator": "DIMM1",
+          "Capacity": 8589934592,
+          "Speed": 3200,
+          "Manufacturer": "019400000194"
+        },
+        {
+          "BankLabel": "",
+          "DeviceLocator": "DIMM2",
+          "Capacity": 8589934592,
+          "Speed": 3200,
+          "Manufacturer": "019400000194"
+        }
+      ],
+      "UsadaBytes": 13968625664,
+      "UsoPct": 82.6
+    },
+    "discos": {
+      "volumes": [
+        {
+          "DeviceID": "C:",
+          "VolumeName": "OS",
+          "FileSystem": "NTFS",
+          "TamanhoGB": 217.09,
+          "LivreGB": 35.16,
+          "LivrePct": 16.2
+        },
+        {
+          "DeviceID": "D:",
+          "VolumeName": "DATA",
+          "FileSystem": "NTFS",
+          "TamanhoGB": 931.39,
+          "LivreGB": 917.12,
+          "LivrePct": 98.5
+        }
+      ],
+      "discos_fisicos": [
+        {
+          "Model": "BR21  DEVICE V1.00 USB Device",
+          "MediaType": null,
+          "InterfaceType": "USB",
+          "TamanhoGB": 0
+        },
+        {
+          "Model": "WDC WD10EZEX-75WN4A1",
+          "MediaType": "Fixed hard disk media",
+          "InterfaceType": "SCSI",
+          "TamanhoGB": 931.51
+        },
+        {
+          "Model": "NVMe KBG40ZNS256G NVMe KIOXIA 256GB",
+          "MediaType": "Fixed hard disk media",
+          "InterfaceType": "SCSI",
+          "TamanhoGB": 238.47
+        }
+      ]
+    }
+  },
+  "host_dns": "berilio-d.eletronuclear.gov.br",
+  "erro_dns": null,
+  "amostras": [
+    {
+      "timestamp": "2026-11-30T13:48:22.996677",
+      "marcada": false,
+      "delta_rx_bytes": 2969,
+      "delta_tx_bytes": 7196,
+      "rx_mbps": 0.024,
+      "tx_mbps": 0.057,
+      "ping_ms": 12.0,
+      "jitter_ms": 3.0,
+      "perda_pct": 0.0,
+      "dns_ms": 2.61
+    },
+    {
+      "timestamp": "2026-11-30T13:48:27.622353",
+      "marcada": false,
+      "delta_rx_bytes": 8390,
+      "delta_tx_bytes": 1930,
+      "rx_mbps": 0.014,
+      "tx_mbps": 0.003,
+      "ping_ms": 11.33,
+      "jitter_ms": 2.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.56
+    },
+    {
+      "timestamp": "2026-11-30T13:48:32.234543",
+      "marcada": false,
+      "delta_rx_bytes": 25005,
+      "delta_tx_bytes": 333838,
+      "rx_mbps": 0.043,
+      "tx_mbps": 0.578,
+      "ping_ms": 12.33,
+      "jitter_ms": 5.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.62
+    },
+    {
+      "timestamp": "2026-11-30T13:48:36.850970",
+      "marcada": false,
+      "delta_rx_bytes": 5133,
+      "delta_tx_bytes": 7957,
+      "rx_mbps": 0.009,
+      "tx_mbps": 0.014,
+      "ping_ms": 9.33,
+      "jitter_ms": 2.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.6
+    },
+    {
+      "timestamp": "2026-11-30T13:48:41.461620",
+      "marcada": false,
+      "delta_rx_bytes": 1515,
+      "delta_tx_bytes": 924,
+      "rx_mbps": 0.003,
+      "tx_mbps": 0.002,
+      "ping_ms": 13.0,
+      "jitter_ms": 3.0,
+      "perda_pct": 0.0,
+      "dns_ms": 0.6
+    },
+    {
+      "timestamp": "2026-11-30T13:48:46.068573",
+      "marcada": false,
+      "delta_rx_bytes": 26136,
+      "delta_tx_bytes": 289663,
+      "rx_mbps": 0.045,
+      "tx_mbps": 0.504,
+      "ping_ms": 10.67,
+      "jitter_ms": 1.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.48
+    },
+    {
+      "timestamp": "2026-11-30T13:48:50.673767",
+      "marcada": false,
+      "delta_rx_bytes": 5001,
+      "delta_tx_bytes": 1329,
+      "rx_mbps": 0.009,
+      "tx_mbps": 0.002,
+      "ping_ms": 12.67,
+      "jitter_ms": 6.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.54
+    },
+    {
+      "timestamp": "2026-11-30T13:48:55.273336",
+      "marcada": true,
+      "delta_rx_bytes": 26119,
+      "delta_tx_bytes": 268787,
+      "rx_mbps": 0.045,
+      "tx_mbps": 0.467,
+      "ping_ms": 11.67,
+      "jitter_ms": 5.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.63
+    },
+    {
+      "timestamp": "2026-11-30T13:48:59.929112",
+      "marcada": true,
+      "delta_rx_bytes": 9471,
+      "delta_tx_bytes": 822,
+      "rx_mbps": 0.016,
+      "tx_mbps": 0.001,
+      "ping_ms": 14.0,
+      "jitter_ms": 5.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.6
+    },
+    {
+      "timestamp": "2026-11-30T13:49:04.538893",
+      "marcada": true,
+      "delta_rx_bytes": 23110,
+      "delta_tx_bytes": 224725,
+      "rx_mbps": 0.04,
+      "tx_mbps": 0.387,
+      "ping_ms": 12.67,
+      "jitter_ms": 4.0,
+      "perda_pct": 0.0,
+      "dns_ms": 0.48
+    },
+    {
+      "timestamp": "2026-11-30T13:49:09.136612",
+      "marcada": true,
+      "delta_rx_bytes": 2764,
+      "delta_tx_bytes": 8246,
+      "rx_mbps": 0.005,
+      "tx_mbps": 0.014,
+      "ping_ms": 10.67,
+      "jitter_ms": 2.0,
+      "perda_pct": 0.0,
+      "dns_ms": 0.47
+    },
+    {
+      "timestamp": "2026-11-30T13:49:13.724454",
+      "marcada": true,
+      "delta_rx_bytes": 3959,
+      "delta_tx_bytes": 2697,
+      "rx_mbps": 0.007,
+      "tx_mbps": 0.005,
+      "ping_ms": 12.0,
+      "jitter_ms": 2.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.5
+    },
+    {
+      "timestamp": "2026-11-30T13:49:18.339539",
+      "marcada": false,
+      "delta_rx_bytes": 19577,
+      "delta_tx_bytes": 267930,
+      "rx_mbps": 0.034,
+      "tx_mbps": 0.466,
+      "ping_ms": 10.33,
+      "jitter_ms": 1.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.51
+    },
+    {
+      "timestamp": "2026-11-30T13:49:22.951212",
+      "marcada": false,
+      "delta_rx_bytes": 2440,
+      "delta_tx_bytes": 7312,
+      "rx_mbps": 0.004,
+      "tx_mbps": 0.013,
+      "ping_ms": 8.33,
+      "jitter_ms": 0.5,
+      "perda_pct": 0.0,
+      "dns_ms": 0.58
+    },
+    {
+      "timestamp": "2026-11-30T13:49:27.576371",
+      "marcada": false,
+      "delta_rx_bytes": 22407,
+      "delta_tx_bytes": 285925,
+      "rx_mbps": 0.039,
+      "tx_mbps": 0.496,
+      "ping_ms": 11.33,
+      "jitter_ms": 3.0,
+      "perda_pct": 0.0,
+      "dns_ms": 5.61
+    }
+  ],
+  "fim_iso": "2026-11-30T13:49:28.524243",
+  "resumo": {
+    "total_amostras": 15,
+    "rx_mbps": {
+      "media": 0.022,
+      "maximo": 0.045,
+      "qtd_validas": 15
+    },
+    "tx_mbps": {
+      "media": 0.201,
+      "maximo": 0.578,
+      "qtd_validas": 15
+    },
+    "ping_ms": {
+      "media": 11.489,
+      "maximo": 14.0,
+      "qtd_validas": 15
+    },
+    "jitter_ms": {
+      "media": 3.267,
+      "maximo": 6.5,
+      "qtd_validas": 15
+    },
+    "perda_pct": {
+      "media": 0.0,
+      "maximo": 0.0,
+      "qtd_validas": 15
+    },
+    "dns_ms": {
+      "media": 1.026,
+      "maximo": 5.61,
+      "qtd_validas": 15
+    }
+  },
+  "resumo_analise": {
+    "total_amostras": 5,
+    "rx_mbps": {
+      "media": 0.023,
+      "maximo": 0.045,
+      "qtd_validas": 5
+    },
+    "tx_mbps": {
+      "media": 0.175,
+      "maximo": 0.467,
+      "qtd_validas": 5
+    },
+    "ping_ms": {
+      "media": 12.202,
+      "maximo": 14.0,
+      "qtd_validas": 5
+    },
+    "jitter_ms": {
+      "media": 3.9,
+      "maximo": 5.5,
+      "qtd_validas": 5
+    },
+    "perda_pct": {
+      "media": 0.0,
+      "maximo": 0.0,
+      "qtd_validas": 5
+    },
+    "dns_ms": {
+      "media": 0.536,
+      "maximo": 0.63,
+      "qtd_validas": 5
+    }
+  },
+  "aviso_enlace": "Aviso de enlace: negociado 100 Mbps (suportado ate 1000 Mbps) em 'Ethernet'."
+}

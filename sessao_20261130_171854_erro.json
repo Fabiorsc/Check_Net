@@ -1,0 +1,94 @@
+{
+  "id_sessao": "20261130_171854",
+  "erro_ip": "Falha na resolucao DNS de 'beilio-d.eletronuclear.gov.br': [Errno 11001] getaddrinfo failed",
+  "dados_pc": {
+    "coletado_em": "2026-11-30T17:18:59.956404",
+    "sistema": {
+      "NomeComputador": "M041285C",
+      "Dominio": "eletronuclear.gov.br",
+      "Fabricante": "Dell Inc.",
+      "Modelo": "XPS 8940",
+      "SistemaOperacional": "Microsoft Windows 11 Pro",
+      "VersaoSO": "10.0.26100",
+      "ArquiteturaSO": "64 bits",
+      "UltimoBoot": "2026-11-30T08:35:34.5000000-03:00",
+      "usuario": "ffabio"
+    },
+    "cpu": {
+      "processadores": [
+        {
+          "Name": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+          "NumberOfCores": 8,
+          "NumberOfLogicalProcessors": 16,
+          "MaxClockSpeed": 2901,
+          "LoadPercentage": 1
+        }
+      ],
+      "nucleos_fisicos": 8,
+      "nucleos_logicos": 16,
+      "carga_pct": 1.0
+    },
+    "memoria": {
+      "TotalVisivelBytes": 16901431296,
+      "LivreBytes": 3113345024,
+      "Pentes": [
+        {
+          "BankLabel": "",
+          "DeviceLocator": "DIMM1",
+          "Capacity": 8589934592,
+          "Speed": 3200,
+          "Manufacturer": "019400000194"
+        },
+        {
+          "BankLabel": "",
+          "DeviceLocator": "DIMM2",
+          "Capacity": 8589934592,
+          "Speed": 3200,
+          "Manufacturer": "019400000194"
+        }
+      ],
+      "UsadaBytes": 13788086272,
+      "UsoPct": 81.6
+    },
+    "discos": {
+      "volumes": [
+        {
+          "DeviceID": "C:",
+          "VolumeName": "OS",
+          "FileSystem": "NTFS",
+          "TamanhoBytes": 233099489280,
+          "LivreBytes": 37396942848,
+          "LivrePct": 16.0
+        },
+        {
+          "DeviceID": "D:",
+          "VolumeName": "DATA",
+          "FileSystem": "NTFS",
+          "TamanhoBytes": 1000068870144,
+          "LivreBytes": 984745140224,
+          "LivrePct": 98.5
+        }
+      ],
+      "discos_fisicos": [
+        {
+          "Model": "BR21  DEVICE V1.00 USB Device",
+          "MediaType": "Dispositivo USB",
+          "InterfaceType": "USB",
+          "TamanhoBytes": 0
+        },
+        {
+          "Model": "WDC WD10EZEX-75WN4A1",
+          "MediaType": "Fixed hard disk media",
+          "InterfaceType": "SCSI",
+          "TamanhoBytes": 1000202273280
+        },
+        {
+          "Model": "NVMe KBG40ZNS256G NVMe KIOXIA 256GB",
+          "MediaType": "Fixed hard disk media",
+          "InterfaceType": "SCSI",
+          "TamanhoBytes": 256052966400
+        }
+      ]
+    }
+  }
+}
