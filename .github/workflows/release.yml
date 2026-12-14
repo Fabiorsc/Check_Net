@@ -35,7 +35,7 @@ jobs:
         run: >
           python -m PyInstaller --noconfirm --clean --windowed --onedir
           --name CheckNet
-          --icon=resources/CheckNet.ico
+          --icon="${{ github.workspace }}/resources/CheckNet.ico"
           --add-data "${{ github.workspace }}/resources;resources"
           --distpath dist/onedir
           --workpath build/onedir
@@ -51,7 +51,7 @@ jobs:
         run: >
           python -m PyInstaller --noconfirm --clean --windowed --onefile
           --name CheckNet
-          --icon=resources/CheckNet.ico
+          --icon="${{ github.workspace }}/resources/CheckNet.ico"
           --add-data "${{ github.workspace }}/resources;resources"
           --distpath dist/onefile
           --workpath build/onefile
