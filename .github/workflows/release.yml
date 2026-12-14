@@ -68,4 +68,4 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         shell: pwsh
         run: |
-          gh release create "$env:GITHUB_REF_NAME" dist/CheckNet.exe dist/CheckNet-onedir.zip --verify-tag --title "$env:GITHUB_REF_NAME" --generate-notes
+          gh release create "$env:GITHUB_REF_NAME" dist/CheckNet.exe dist/CheckNet-onedir.zip --verify-tag --title "$env:GITHUB_REF_NAME" --notes-file .github/release-notes.md
