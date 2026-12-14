@@ -1,0 +1,71 @@
+name: Build and Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Preparar diretórios
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path build/spec-onedir, build/spec-onefile | Out-Null
+
+      - name: Compilar versão Onedir
+        run: >
+          python -m PyInstaller --noconfirm --clean --windowed --onedir
+          --name CheckNet
+          --icon=resources/CheckNet.ico
+          --add-data "resources;resources"
+          --distpath dist/onedir
+          --workpath build/onedir
+          --specpath build/spec-onedir
+          main.py
+
+      - name: Compactar versão Onedir
+        shell: pwsh
+        run: |
+          Compress-Archive -Path dist/onedir/CheckNet -DestinationPath dist/CheckNet-onedir.zip -Force
+
+      - name: Compilar versão Onefile
+        run: >
+          python -m PyInstaller --noconfirm --clean --windowed --onefile
+          --name CheckNet
+          --icon=resources/CheckNet.ico
+          --add-data "resources;resources"
+          --distpath dist/onefile
+          --workpath build/onefile
+          --specpath build/spec-onefile
+          main.py
+
+      - name: Preparar executável Onefile
+        shell: pwsh
+        run: |
+          Copy-Item dist/onefile/CheckNet.exe dist/CheckNet.exe
+
+      - name: Publicar GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: pwsh
+        run: |
+          gh release create "$env:GITHUB_REF_NAME" dist/CheckNet.exe dist/CheckNet-onedir.zip --verify-tag --title "$env:GITHUB_REF_NAME" --generate-notes
