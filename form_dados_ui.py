@@ -43,54 +43,6 @@ class FormDadosUI(tk.Toplevel):
         self.btn_fechar = ttk.Button(frame_topo, text="Fechar")
         self.btn_fechar.grid(row=0, column=3)
 
-    # def _criar_cabecalho_sessao(self):
-    #     frame_sessao = ttk.LabelFrame(
-    #         self, text="Identificação e Contexto da Sessão", padding=(12, 8)
-    #     )
-    #     frame_sessao.pack(fill=tk.X, padx=12, pady=(0, 8))
-
-    #     for col in (1, 3):
-    #         frame_sessao.columnconfigure(col, weight=1)
-
-    #     self.lbl_id_sessao = ttk.Label(frame_sessao, text="-")
-    #     self.lbl_periodo = ttk.Label(frame_sessao, text="-")
-    #     self.lbl_interface = ttk.Label(frame_sessao, text="-")
-    #     self.lbl_alvo = ttk.Label(frame_sessao, text="-")
-    #     self.lbl_aviso_enlace = ttk.Label(frame_sessao, text="-")
-    #     self.lbl_erro_dns = ttk.Label(frame_sessao, text="-")
-
-    #     ttk.Label(frame_sessao, text="ID da Sessão:").grid(
-    #         row=0, column=0, sticky=tk.W, padx=(0, 6), pady=2
-    #     )
-    #     self.lbl_id_sessao.grid(row=0, column=1, sticky=tk.W, padx=(0, 16), pady=2)
-
-    #     ttk.Label(frame_sessao, text="Início / Fim:").grid(
-    #         row=0, column=2, sticky=tk.W, padx=(0, 6), pady=2
-    #     )
-    #     self.lbl_periodo.grid(row=0, column=3, sticky=tk.W, pady=2)
-
-    #     ttk.Label(frame_sessao, text="Interface:").grid(
-    #         row=1, column=0, sticky=tk.W, padx=(0, 6), pady=2
-    #     )
-    #     self.lbl_interface.grid(row=1, column=1, sticky=tk.W, padx=(0, 16), pady=2)
-
-    #     ttk.Label(frame_sessao, text="Alvo (IP / DNS):").grid(
-    #         row=1, column=2, sticky=tk.W, padx=(0, 6), pady=2
-    #     )
-    #     self.lbl_alvo.grid(row=1, column=3, sticky=tk.W, pady=2)
-
-    #     ttk.Label(frame_sessao, text="Aviso Enlace:").grid(
-    #         row=2, column=0, sticky=tk.W, padx=(0, 6), pady=2
-    #     )
-    #     self.lbl_aviso_enlace.grid(
-    #         row=2, column=1, sticky=tk.W, padx=(0, 16), pady=2
-    #     )
-
-    #     ttk.Label(frame_sessao, text="Status / Erro DNS:").grid(
-    #         row=2, column=2, sticky=tk.W, padx=(0, 6), pady=2
-    #     )
-    #     self.lbl_erro_dns.grid(row=2, column=3, sticky=tk.W, pady=2)
-
     def _criar_cabecalho_sessao(self):
             frame_sessao = ttk.LabelFrame(
                 self, text="Identificação e Contexto da Sessão", padding=(12, 8)

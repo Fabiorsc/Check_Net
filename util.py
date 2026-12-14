@@ -164,56 +164,6 @@ def _get_label_resumo(chave :str) -> str:
     return dict_resumo.get(chave, chave)
 
 def _get_label_pc(chave :str) -> str:
-    # chave_lower = chave.lower()
-    # dict_pc ={
-    #     'arquiteturaso':             'Arquitetura do SO',
-    #     'banklabel':                 'Banco de memória',
-    #     'capacity':                  'Capacidade',
-    #     'carga_pct':                 'Carga (%)',
-    #     'coletado_em':               'Coletado em:',
-    #     'cpu':                       'CPU',
-    #     'deviceid':                  'Dispositivo',
-    #     'devicelocator':             'Slot',
-    #     'discos':                    'Discos',
-    #     'discos_fisicos':            'Discos Físicos',
-    #     'dominio':                   'Domínio',
-    #     'fabricante':                'Fabricante',
-    #     'filesystem':                'Sistema de arquivos',
-    #     'interfacetype':             'Interface',
-    #     'livregb':                   'Livre (GB)',
-    #     'livremb':                   'Livre (MB)',
-    #     'livrepct':                  'Livre (%)',
-    #     'loadpercentage':            'CPU ocupada (%)',
-    #     'manufacturer':              'Fabricante',
-    #     'maxclockspeed':             'Clock máximo',
-    #     'mediatype':                 'Tipo de mídia',
-    #     'memoria':                   'Memória',
-    #     'modelo':                    'Modelo',
-    #     'model':                     'Modelo',
-    #     'name':                      'Nome',
-    #     'nomecomputador':            'Nome do computador',
-    #     'nucleos_fisicos':           'Núcleos físicos',
-    #     'nucleos_logicos':           'Núcleos lógicos',
-    #     'numberofcores':             'Núcleos físicos',
-    #     'numberoflogicalprocessors': 'Processadores lógicos',
-    #     'pentes':                    'Pentes de memória',
-    #     'processadores':             'Procesadores',
-    #     'sistema':                   'Sistema',
-    #     'sistemaoperacional':        'Sistema operacional',
-    #     'speed':                     'Velocidade',
-    #     'tamanhogb':                 'Tamanho (GB)',
-    #     'totalgb':                   'Total (GB)',
-    #     'totalvisivelmb':            'Total visível (MB)',
-    #     'ultimoboot':                'Último boot',
-    #     'usadamb':                   'Usada (MB)',
-    #     'usopct':                    'Uso (%)',
-    #     'usuario':                   'Usuário',
-    #     'versaoso':                  'Versão do SO',
-    #     'volumename':                'Rótulo do volume',
-    #     'volumes':                   'Volumes',
-    # }
-    # return dict_pc.get(chave_lower, chave)
-
     cfg = DICT_PC.get(chave.lower(), None)
     return cfg[1] if cfg else chave
 
