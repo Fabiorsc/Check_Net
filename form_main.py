@@ -18,6 +18,7 @@ class FormMain(tk.Tk):
     def __init__(self):
         super().__init__()
         self.title("Monitor de Desempenho de Rede")
+        self.iconbitmap(os.path.join(os.path.dirname(__file__), "resources", "CheckNet.ico"))
         self.geometry("920x600")
         self.minsize(780, 480)
 

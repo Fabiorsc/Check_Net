@@ -10,6 +10,7 @@ class FormDadosEvents:
     def __init__(self, ui):
         self.ui = ui
         self.dados_json = None
+        # self.iconbitmap(os.path.join(os.path.dirname(__file__), "resources", "CheckNet.ico"))
 
     def on_abrir_json(self):
         caminho = filedialog.askopenfilename(

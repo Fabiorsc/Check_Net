@@ -12,6 +12,7 @@ class RunnerWindows:
         encoding="cp1252",
         errors="replace",
         timeout=timeout,
+        creationflags=subprocess.CREATE_NO_WINDOW,
     )
     return proc.stdout.strip()
 

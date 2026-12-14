@@ -1,3 +1,4 @@
+import os
 import tkinter as tk
 from tkinter import ttk
 
@@ -9,6 +10,7 @@ class FormDadosUI(tk.Toplevel):
     def __init__(self, master=None, caminho_json=None):
         super().__init__(master)
         self.title("Resultados Completos da Sessão")
+        self.iconbitmap(os.path.join(os.path.dirname(__file__), "resources", "CheckNet.ico"))
         self.geometry("1020x680")
         self.minsize(840, 520)
 
