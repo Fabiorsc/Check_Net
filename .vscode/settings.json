@@ -2,6 +2,8 @@
     "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
     "python.terminal.executeInFileDir": false,
     "python.terminal.activateEnvironment": true,
+    "terminal.integrated.defaultProfile.windows": "Command Prompt (venv)",
+    "terminal.integrated.cwd": "${workspaceFolder}",
     "terminal.integrated.profiles.windows": {
         "Command Prompt (venv)": {
             "path": "cmd.exe",
