@@ -509,23 +509,13 @@ class FormDadosEvents:
                     no = tree.insert(pai, tk.END, text=str(chave), values=("",))
                     self._inserir_no_tree_pc(tree, no, subvalor, novo_caminho)
                 else:
-                    print(f"chave: {chave} >> valor: {str(subvalor)} ({type(subvalor)})")
-                    # temp_lst.append(chave)
-
+                    # print(f"chave: {chave} >> valor: {str(subvalor)} ({type(subvalor)})") #Debug
                     caminho_completo = ".".join(novo_caminho)
-
-
 
                     if isinstance(subvalor, bool):
                         stop=""
                     else:
                         texto_val = _format_value(chave, subvalor)
-
-                    # if isinstance(subvalor, (int, float)) and not isinstance(subvalor, bool) and self._eh_campo_tamanho(caminho_completo):
-                    #     texto_val = _formatar_tamanho_bytes(subvalor)
-                    # else: 
-                    #     texto_val = str(subvalor)
-
 
                     chave = _get_label_pc(chave)
                     # TODO: criar função _FORMAT_VALUE() para formatar valor por label.
