@@ -71,7 +71,7 @@ jobs:
           python -m PyInstaller --noconfirm --clean --windowed --onedir
           --name CheckNet
           --icon="${{ github.workspace }}/resources/CheckNet.ico"
-          --version-file build/version_info.txt
+          --version-file "${{ github.workspace }}/build/version_info.txt"
           --add-data "${{ github.workspace }}/resources;resources"
           --distpath dist/onedir
           --workpath build/onedir
@@ -88,7 +88,7 @@ jobs:
           python -m PyInstaller --noconfirm --clean --windowed --onefile
           --name CheckNet
           --icon="${{ github.workspace }}/resources/CheckNet.ico"
-          --version-file build/version_info.txt
+          --version-file "${{ github.workspace }}/build/version_info.txt"
           --add-data "${{ github.workspace }}/resources;resources"
           --distpath dist/onefile
           --workpath build/onefile
