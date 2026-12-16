@@ -11,12 +11,13 @@ from metricas_rede import resolver_e_validar_alvo
 from net_interface import listar_interfaces_rede
 from sessao_monitoramento import SessaoMonitoramento
 from util import _formatar_encoding_nome
-
+from form_sobre import abrir_sobre
 
 class FormMain(tk.Tk):
 
     def __init__(self):
         super().__init__()
+        self.withdraw()
         self.title("Monitor de Desempenho de Rede")
         self.iconbitmap(os.path.join(os.path.dirname(__file__), "resources", "CheckNet.ico"))
         self.geometry("920x600")
@@ -32,6 +33,24 @@ class FormMain(tk.Tk):
         self._criar_widgets()
         self._carregar_interfaces()
 
+        self.deiconify()
+    # def __init__(self):
+    #     super().__init__()
+    #     self.title("Monitor de Desempenho de Rede")
+    #     self.iconbitmap(os.path.join(os.path.dirname(__file__), "resources", "CheckNet.ico"))
+    #     self.geometry("920x600")
+    #     self.minsize(780, 480)
+
+    #     self._stop_event = threading.Event()
+    #     self._thread_monitor = None
+    #     self._monitor_atual = None
+    #     self._marcacao_ativa = False
+    #     self._ultimo_json_gerado = None
+
+    #     self._criar_menu()
+    #     self._criar_widgets()
+    #     self._carregar_interfaces()
+
     def _criar_menu(self):
         barra_menu = tk.Menu(self)
 
@@ -41,7 +60,11 @@ class FormMain(tk.Tk):
             command=self._abrir_resultados_completos,
         )
         barra_menu.add_cascade(label="Resultados", menu=menu_resultados)
-
+        
+        menu_ajuda = tk.Menu(barra_menu, tearoff=0)
+        menu_ajuda.add_command(label="Sobre", command=lambda: abrir_sobre(self, "CheckNet", "Monitor de Desempenho de Rede", os.path.join(os.path.dirname(__file__), "resources", "CheckNet.ico")))
+        barra_menu.add_cascade(label="Ajuda", menu=menu_ajuda)
+        
         self.config(menu=barra_menu)
 
     def _criar_widgets(self):
