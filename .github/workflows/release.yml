@@ -30,12 +30,48 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path build/spec-onedir, build/spec-onefile | Out-Null
+          
+      - name: Gerar metadados de versão
+        shell: pwsh
+        run: |
+          $versao = $env:GITHUB_REF_NAME -replace '^v', ''
+          $partes = @($versao.Split('.'))
 
+          if ($partes.Count -gt 4) { throw "Versão inválida: $versao" }
+
+          $numeros = @($partes | ForEach-Object { if ($_ -notmatch '^\d+$') { throw "Versão inválida: $versao" }; [int]$_ })
+          while ($numeros.Count -lt 4) { $numeros += 0 }
+
+          $versao_tupla = "(" + ($numeros -join ", ") + ")"
+          $versao_completa = $numeros -join "."
+
+          $conteudo = @"
+          VSVersionInfo(
+           ffi=FixedFileInfo(filevers=$versao_tupla, prodvers=$versao_tupla, mask=0x3f, flags=0x0, OS=0x40004, fileType=0x1, subtype=0x0, date=(0,0)),
+           kids=[
+            StringFileInfo([StringTable('040904B0', [
+             StringStruct('CompanyName', 'Devbrax Software'),
+             StringStruct('FileDescription', 'CheckNet - Monitor de Desempenho de Rede'),
+             StringStruct('FileVersion', '$versao_completa'),
+             StringStruct('InternalName', 'CheckNet'),
+             StringStruct('LegalCopyright', 'Copyright (c) Devbrax Software'),
+             StringStruct('OriginalFilename', 'CheckNet.exe'),
+             StringStruct('ProductName', 'CheckNet'),
+             StringStruct('ProductVersion', '$versao_completa')
+            ])]),
+            VarFileInfo([VarStruct('Translation', [1033, 1200])])
+           ]
+          )
+          "@
+
+          Set-Content -Path build/version_info.txt -Value $conteudo -Encoding utf8
+              
       - name: Compilar versão Onedir
         run: >
           python -m PyInstaller --noconfirm --clean --windowed --onedir
           --name CheckNet
           --icon="${{ github.workspace }}/resources/CheckNet.ico"
+          --version-file build/version_info.txt
           --add-data "${{ github.workspace }}/resources;resources"
           --distpath dist/onedir
           --workpath build/onedir
@@ -52,6 +88,7 @@ jobs:
           python -m PyInstaller --noconfirm --clean --windowed --onefile
           --name CheckNet
           --icon="${{ github.workspace }}/resources/CheckNet.ico"
+          --version-file build/version_info.txt
           --add-data "${{ github.workspace }}/resources;resources"
           --distpath dist/onefile
           --workpath build/onefile
