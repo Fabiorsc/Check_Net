@@ -33,23 +33,11 @@ class FormMain(tk.Tk):
         self._criar_widgets()
         self._carregar_interfaces()
 
+        x = (self.winfo_screenwidth() - 920) // 2
+        y = (self.winfo_screenheight() - 600) // 2
+        self.geometry(f"920x600+{x}+{y}")
+
         self.deiconify()
-    # def __init__(self):
-    #     super().__init__()
-    #     self.title("Monitor de Desempenho de Rede")
-    #     self.iconbitmap(os.path.join(os.path.dirname(__file__), "resources", "CheckNet.ico"))
-    #     self.geometry("920x600")
-    #     self.minsize(780, 480)
-
-    #     self._stop_event = threading.Event()
-    #     self._thread_monitor = None
-    #     self._monitor_atual = None
-    #     self._marcacao_ativa = False
-    #     self._ultimo_json_gerado = None
-
-    #     self._criar_menu()
-    #     self._criar_widgets()
-    #     self._carregar_interfaces()
 
     def _criar_menu(self):
         barra_menu = tk.Menu(self)
